@@ -1,4 +1,4 @@
-readme_content = f"""# P-SSA: Parallel Social Spider Algorithm for TSP
+ P-SSA: Parallel Social Spider Algorithm for TSP
 
 ## Project Overview
 This repository contains a GPU-accelerated implementation of the **Parallel Social Spider Algorithm (P-SSA)** designed to solve the Traveling Salesman Problem (TSP). By leveraging NVIDIA CUDA and a Producer-Consumer architecture with Warp operations, this solver significantly reduces the computation time for large-scale TSP instances.
@@ -34,7 +34,4 @@ In our latest execution on the `xrh24104` dataset:
 3. **Compile:** `make`
 4. **Execute:** `./gpussa --test tsp/your_problem.tsp --alg ssa_gpu --iter 100`"""
 
-with open('GITHUB_README.md', 'w') as f:
-    f.write(readme_content)
-
-print("✓ A formatted GITHUB_README.md file has been created in your workspace.")
+ 
